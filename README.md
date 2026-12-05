@@ -215,7 +215,7 @@ Publish the website in the LocalHost.
 ```
 ## OUTPUT:
 
-![alt text](<../Screenshot 2026-12-05 174209.png>)
+![alt text](</Screenshot 2026-12-05 174209.png>)
 
 
 ## RESULT:
